@@ -6,7 +6,7 @@ The CAST (Clever Autonomous Stock Trading) project has the goal of trading as re
 
 |             | Build Status                                                                                                            |
 |-------------|-------------------------------------------------------------------------------------------------------------------------|
-| Master      | ![Java CI with Gradle](https://github.com/LukasBreuerDE/cast/workflows/Java%20CI%20with%20Gradle/badge.svg) |
+| Master      | ![Java CI with Gradle](https://github.com/breuerlukas/cast/actions/workflows/gradle.yml/badge.svg) |
 
 ## Scientific background
 In 2011, the Polish computer scientist Miroslaw Kordos published a paper entitled "A new approach to neural network based stock trading strategy". In this article, Kordos describes how neural networks can be used to develop a trading strategy. The idea of this paper was used to implement CAST. However, in many places the paper's statements were deviated from in order to improve the results.
@@ -31,5 +31,5 @@ To reduce the risk of losses during the review phase, the Investopedia simulator
 
 ## License
 
-[GPL](https://github.com/LukasBreuerDE/cast/blob/master/LICENSE.md)
+[GPL](https://github.com/breuerlukas/cast/blob/master/LICENSE.md)
 
